@@ -2,15 +2,17 @@
 
 **Look at a switch. Click it from your HOTAS.** Sightline XR uses eye tracking to aim the cursor in DCS World VR. It snaps to nearby cockpit controls so you can press buttons and turn knobs without reaching for the mouse.
 
-**[Download for Windows x64](https://github.com/daniellegraham/SightlineXR/releases/latest)** · [Free for personal use](LICENSE.md) · [11 supported aircraft modules](docs/aircraft.md) · [First flight](docs/getting-started.md) · [Controls](docs/controls.md)
+**[Download for Windows x64](https://github.com/daniellegraham/SightlineXR/releases/latest)** · **[▶ Watch on YouTube](https://youtu.be/4yf47vbfIeY)** · [Free for personal use](LICENSE.md) · [11 supported modules](docs/aircraft.md) · [First flight](docs/getting-started.md) · [Controls](docs/controls.md)
 
-![Sightline XR Cockpit page with all 11 supported modules beside the AH-64D Apache pilot map. Blue dots mark switches and keys, amber dots mark rotary controls, and a green ring highlights the right display’s brightness knob.](assets/apache-pilot.png)
-
-**AH-64D Apache · Pilot seat** — The green ring marks the right display’s brightness knob, one of **206 mapped controls**. Select **CPG** in Sightline to explore the copilot/gunner’s 205 controls.
+[![Watch the Sightline XR demo on YouTube. Aim with your eyes and operate the AH-64D Apache cockpit with your HOTAS in DCS World VR.](assets/sightline-xr-demo.jpg)](https://youtu.be/4yf47vbfIeY)
 
 ## Supported aircraft
 
 Preview your cockpit before you fly. In **Cockpit**, choose an aircraft and seat, zoom in and hover over a dot to see which control the pointer selects. In flight, Sightline follows your aircraft and seat automatically.
+
+![Sightline XR Cockpit page with all 11 supported modules beside the AH-64D Apache pilot map. Blue dots mark switches and keys, amber dots mark rotary controls, and a green ring highlights the right display’s brightness knob.](assets/apache-pilot.png)
+
+**AH-64D Apache · Pilot seat** — The green ring marks the right display’s brightness knob, one of **206 mapped controls**. Select **CPG** in Sightline to explore the copilot/gunner’s 205 controls.
 
 - **Helicopters** — AH-64D Apache, CH-47F Chinook, Ka-50 Black Shark 2 and 3, OH-58D Kiowa and UH-1H Huey.
 - **Fixed-wing aircraft** — A-10C, A-10C II, F-16C Viper, F/A-18C Hornet and TF-51D Mustang.
