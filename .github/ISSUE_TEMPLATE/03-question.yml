@@ -1,0 +1,37 @@
+name: "Question or suggestion"
+description: "Ask for help or permissions, suggest a feature or flag unclear documentation."
+title: "[Question] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Keep full logs, account details, device IDs, file paths and game data private.
+        For a security concern, use Security → Advisories to report privately. If unavailable, ask only for a private contact.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Topic"
+      description: "Choose the nearest topic."
+      options:
+        - "Setup or use"
+        - "Feature suggestion"
+        - "Documentation"
+        - "Licence or permission"
+        - "Request for a private contact"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "Question or suggestion"
+      description: "Describe your goal or the page you were reading. For private matters, request a contact without including details."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Public report"
+      options:
+        - label: "I removed personal data and any private or proprietary files."
+          required: true

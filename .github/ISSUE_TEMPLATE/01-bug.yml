@@ -1,0 +1,72 @@
+name: "Bug report"
+description: "Report a setup, controller or pointer problem."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Keep full logs, account details, device IDs, file paths and game data private.
+        For a security concern, use Security → Advisories to report privately. If unavailable, ask only for a private contact.
+  - type: input
+    id: version
+    attributes:
+      label: "Sightline XR version"
+      description: "Find the version at the bottom of the sidebar."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "System and VR setup"
+      description: "Windows and DCS versions, headset model and OpenXR runtime. Omit serial numbers."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Affected area"
+      description: "Choose the closest option."
+      options:
+        - "Setup or integration"
+        - "Input or assignments"
+        - "Pointer or tracking"
+        - "Cockpit map"
+        - "Calibration or alignment"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: seat
+    attributes:
+      label: "Aircraft and seat"
+      description: "Include the panel and control if relevant."
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "Start with the initial screen or flight situation."
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: "Expected and actual results"
+      description: "Describe both. For aim issues distinguish the ring from the DCS cursor."
+    validations:
+      required: true
+  - type: textarea
+    id: signals
+    attributes:
+      label: "Status indicators"
+      description: "Summarize Overview or Last interruption. Leave out full logs."
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Public report"
+      options:
+        - label: "I removed personal data and any private or proprietary files."
+          required: true

@@ -1,0 +1,56 @@
+name: "Aircraft or seat request"
+description: "Request a new cockpit or report a missing control."
+title: "[Aircraft] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Keep full logs, account details, device IDs, file paths and game data private.
+        For a security concern, use Security → Advisories to report privately. If unavailable, ask only for a private contact.
+  - type: input
+    id: aircraft
+    attributes:
+      label: "DCS module and seat"
+      description: "Use the module name and exact crew position."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Sightline XR version"
+      description: "Find the version at the bottom of the sidebar."
+    validations:
+      required: true
+  - type: input
+    id: dcs
+    attributes:
+      label: "DCS version and module status"
+      description: "Include the status shown on the Cockpit page, if known."
+    validations:
+      required: false
+  - type: dropdown
+    id: method
+    attributes:
+      label: "How did you check it?"
+      description: "Choose the closest match."
+      options:
+        - "In VR"
+        - "Cockpit preview only"
+        - "Both VR and preview"
+        - "Request for a new module or seat"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "What should be supported?"
+      description: "Describe the panel, control and desired action. If tested, say whether a physical mouse works in DCS."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Public report"
+      options:
+        - label: "I removed personal data and any private or proprietary files."
+          required: true
