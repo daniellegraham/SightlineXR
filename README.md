@@ -4,6 +4,8 @@
 
 **[Download for Windows x64](https://github.com/daniellegraham/SightlineXR/releases/latest)** · **[▶ Watch on YouTube](https://youtu.be/4yf47vbfIeY)** · [Free for personal use](LICENSE.md) · [11 supported modules](docs/aircraft.md) · [First flight](docs/getting-started.md) · [Controls](docs/controls.md)
 
+### **▶ Click the image to watch the video on YouTube**
+
 [![Watch the Sightline XR demo on YouTube. Aim with your eyes and operate the AH-64D Apache cockpit with your HOTAS in DCS World VR.](assets/sightline-xr-demo.jpg)](https://youtu.be/4yf47vbfIeY)
 
 ## Supported aircraft
