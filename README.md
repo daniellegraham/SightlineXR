@@ -2,7 +2,7 @@
 
 **Look at a switch. Click it from your HOTAS.** Sightline XR uses eye tracking to aim the cursor in DCS World VR. It snaps to nearby cockpit controls so you can press buttons and turn knobs without reaching for the mouse.
 
-**[Download for Windows x64](https://github.com/daniellegraham/SightlineXR/releases/latest)** · **[▶ Watch on YouTube](https://youtu.be/4yf47vbfIeY)** · [Free for personal use](LICENSE.md) · [11 supported modules](docs/aircraft.md) · [First flight](docs/getting-started.md) · [Controls](docs/controls.md)
+**[Download for Windows x64](https://github.com/daniellegraham/SightlineXR/releases/latest)** · [Free for personal use](LICENSE.md) · [11 supported modules](docs/aircraft.md) · [First flight](docs/getting-started.md) · [Controls](docs/controls.md)
 
 ### **▶ Click the image to watch the video on YouTube**
 
