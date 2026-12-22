@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sightline XR for DCS World VR | Eye Tracking &amp; HOTAS Controls</title>
+  <meta name="description" content="Use eye tracking to aim at DCS World VR cockpit controls and click with your HOTAS. Download Sightline XR for Windows, see 11 supported modules and get setup help.">
+  <meta name="google-site-verification" content="nSAhGSbTzHMQAe6OKMfKte8ZQj5qmhVRfBwm0ObFOmk">
+  <meta name="theme-color" content="#071219">
+  <link rel="canonical" href="https://daniellegraham.github.io/SightlineXR/">
+  <link rel="alternate" hreflang="en" href="https://daniellegraham.github.io/SightlineXR/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://daniellegraham.github.io/SightlineXR/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://daniellegraham.github.io/SightlineXR/">
+  <link rel="icon" href="./assets/pulse.png" type="image/png">
+  <link rel="preload" href="./assets/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/sightline-xr-demo.jpg" as="image">
+  <link rel="stylesheet" href="./site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sightline XR">
+  <meta property="og:title" content="Sightline XR for DCS World VR | Eye Tracking &amp; HOTAS Controls">
+  <meta property="og:url" content="https://daniellegraham.github.io/SightlineXR/">
+  <meta property="og:description" content="Use eye tracking to aim at DCS World VR cockpit controls and click with your HOTAS. Download Sightline XR for Windows, see 11 supported modules and get setup help.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://daniellegraham.github.io/SightlineXR/assets/sightline-xr-demo.jpg">
+  <meta property="og:image:alt" content="Sightline XR eye control demonstration in DCS VR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Sightline XR",
+  "alternateName": "Sightline XR DCS Edition",
+  "description": "Use eye tracking to aim at DCS World VR cockpit controls and click with your HOTAS. Download Sightline XR for Windows, see 11 supported modules and get setup help.",
+  "url": "https://daniellegraham.github.io/SightlineXR/",
+  "operatingSystem": "Windows x64",
+  "applicationCategory": "UtilitiesApplication",
+  "softwareVersion": "1.0.0",
+  "downloadUrl": "https://github.com/daniellegraham/SightlineXR/releases/download/v1.0.0/SightlineXR-1.0.0-win-x64.zip",
+  "license": "https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md",
+  "sameAs": "https://github.com/daniellegraham/SightlineXR",
+  "author": {
+    "@type": "Person",
+    "name": "daniellegraham",
+    "url": "https://github.com/daniellegraham"
+  },
+  "image": "https://daniellegraham.github.io/SightlineXR/assets/pulse.png",
+  "screenshot": "https://daniellegraham.github.io/SightlineXR/assets/apache-pilot.png",
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "USD",
+    "url": "https://github.com/daniellegraham/SightlineXR/releases/latest"
+  }
+}
+  </script>
+  <script defer src="./preview.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="#top"><img src="./assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a>
+    <nav aria-label="Main"><a href="#features">Features</a><a href="#aircraft">Aircraft</a><a href="#setup">Setup</a></nav>
+    <a class="language" href="./zh/" lang="zh-Hans" hreflang="zh-Hans"><svg class="icon globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>中文</a>
+    <a class="repo" href="https://github.com/daniellegraham/SightlineXR" aria-label="Sightline XR on GitHub"><svg class="icon github" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.18c-3.26.7-3.95-1.4-3.95-1.4-.53-1.35-1.3-1.7-1.3-1.7-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.11-.76.4-1.28.74-1.57-2.6-.29-5.34-1.3-5.34-5.8 0-1.27.46-2.32 1.21-3.14-.12-.3-.52-1.5.12-3.11 0 0 .98-.31 3.22 1.2a11.1 11.1 0 0 1 5.86 0c2.24-1.51 3.22-1.2 3.22-1.2.64 1.61.24 2.81.12 3.11a4.5 4.5 0 0 1 1.21 3.14c0 4.51-2.74 5.5-5.35 5.79.42.37.79 1.08.79 2.17v3.23c0 .31.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div></header>
+  <main>
+    <section class="hero">
+      <div class="scene" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="intro">
+          <p class="label">DCS World VR <i></i> Eye tracking</p>
+          <h1>Sightline <b>XR</b></h1>
+          <p class="tag">Look at a switch. Click with your HOTAS.</p>
+          <p class="summary">Sightline XR uses OpenXR eye tracking to move your cursor in DCS World VR. It snaps to nearby cockpit controls so you can flip switches and turn knobs without reaching for a mouse.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/daniellegraham/SightlineXR/releases/download/v1.0.0/SightlineXR-1.0.0-win-x64.zip"><svg class="icon download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download for Windows</a>
+            <a class="button demo" href="https://www.youtube.com/watch?v=4yf47vbfIeY"><svg class="icon play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m10.1 8.6 5.3 3.4-5.3 3.4Z" fill="currentColor" stroke-width="1"/></svg>Watch demo</a>
+          </div>
+          <p class="meta"><a href="https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0">v1.0.0</a><span>Windows x64</span><a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">Free for personal use</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap tour" id="features">
+      <div class="tour-text">
+        <p class="label">DCS Edition</p>
+        <h2>Inside Sightline XR</h2>
+        <div class="options">
+          <div class="feature">
+            <button type="button" aria-label="Cockpit snapping" aria-pressed="true" aria-controls="view-0"><svg class="icon target" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5M1 12h5m12 0h5M12 18v5"/></svg>Cockpit snapping</button>
+            <p>Preview the switches and knobs for your seat before flying. In the Apache pilot seat, the green ring marks the brightness knob on the right display.</p>
+          </div>
+          <div class="feature">
+            <button type="button" aria-label="HOTAS bindings" aria-pressed="false" aria-controls="view-1"><svg class="icon controls" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6h4m4 0h10M3 18h10m4 0h4M9 3v6m6 6v6M3 12h9m4 0h5m-7-3v6"/></svg>HOTAS bindings</button>
+            <p>Assign clicks and wheel steps to buttons or hat directions with your headset off. Check for conflicts with your saved DCS bindings.</p>
+          </div>
+          <div class="feature">
+            <button type="button" aria-label="Guided setup" aria-pressed="false" aria-controls="view-2"><svg class="icon tune" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 12 3 3 7-7"/></svg>Guided setup</button>
+            <p>Check your DCS folders and installed aircraft in the setup wizard. You can explore the cockpit map offline before enabling integration.</p>
+          </div>
+        </div>
+      </div>
+      <div class="screens">
+        <a id="view-0" class="preview" href="./assets/apache-pilot.png" aria-label="Enlarge Cockpit snapping">
+          <img src="./assets/apache-pilot.png" width="1834" height="1104" alt="Sightline XR cockpit map showing 206 controls in the AH-64D pilot seat." loading="lazy">
+          <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+        </a>
+        <a id="view-1" class="preview" href="./assets/controls.png" aria-label="Enlarge HOTAS bindings">
+          <img src="./assets/controls.png" width="1160" height="800" alt="The Controls page with 11 actions ready for keyboard or joystick assignment." loading="lazy">
+          <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+        </a>
+        <a id="view-2" class="preview" href="./assets/welcome.png" aria-label="Enlarge Guided setup">
+          <img src="./assets/welcome.png" width="1160" height="800" alt="The five steps in the Sightline XR setup wizard." loading="lazy">
+          <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+        </a>
+      </div>
+    </section>
+    <section class="band" id="aircraft"><div class="wrap section">
+      <p class="label">Aircraft support</p>
+      <h2>11 supported modules</h2>
+      <p>Counts include mapped controls across all supported seats in a test installation. The Apache pilot seat and Huey were tried in VR. Other coverage was checked offline.</p>
+      <div class="coverage">
+        <table>
+          <thead><tr><th scope="col">Helicopters</th><th scope="col">Controls</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">AH-64D Apache</th><td>411</td></tr>
+            <tr><th scope="row">CH-47F Chinook</th><td>933</td></tr>
+            <tr><th scope="row">Ka-50 Black Shark 2</th><td>280</td></tr>
+            <tr><th scope="row">Ka-50 Black Shark 3</th><td>281</td></tr>
+            <tr><th scope="row">OH-58D Kiowa</th><td>331</td></tr>
+            <tr><th scope="row">UH-1H Huey</th><td>193</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <thead><tr><th scope="col">Fixed-wing aircraft</th><th scope="col">Controls</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A-10C</th><td>473</td></tr>
+            <tr><th scope="row">A-10C II</th><td>486</td></tr>
+            <tr><th scope="row">F-16C Viper</th><td>288</td></tr>
+            <tr><th scope="row">F/A-18C Hornet</th><td>285</td></tr>
+            <tr><th scope="row">TF-51D Mustang</th><td>174</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="go" href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/aircraft.md">Compare seats and test coverage<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div></section>
+    <section class="wrap section setup" id="setup">
+      <div>
+        <p class="label">Setup</p>
+        <h2>Your first flight</h2>
+        <p>You’ll need DCS World, the <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0">.NET 10 Desktop Runtime for Windows x64</a> and a headset with eye tracking enabled in OpenXR.</p>
+        <a class="go" href="https://github.com/daniellegraham/SightlineXR/releases/latest">Windows release and checksum<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <ol>
+        <li><h3>Extract the Windows ZIP</h3>
+        <p>Read the <a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">licence</a> before installing. Run DCS once, then close it and its launcher. Extract the whole ZIP to a permanent folder and open <strong>Sightline.exe</strong>.</p></li>
+        <li><h3>Link DCS and bind your HOTAS</h3>
+        <p>Confirm both DCS paths and select <strong>Enable integration</strong>. Assign the pointer, left click and right click. Match <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/controls.md">Recenter</a> to your DCS VR binding.</p></li>
+        <li><h3>Check the cursor in VR</h3>
+        <p>Keep Sightline open. Start DCS in OpenXR VR with <strong>Use Mouse</strong> enabled. In a parked aircraft, tap <strong>Sightline Pointer</strong> and check the cursor before clicking.</p></li>
+      </ol>
+      <div class="help"><p>Before moving or removing Sightline, choose <strong>Integration → Restore previous setup</strong>.</p>
+        <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/getting-started.md">Full setup guide</a>
+        <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/troubleshooting.md">Troubleshooting</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <div><a class="brand" href="#top"><img src="./assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a><p>© 2026 @daniellegraham · Independent project</p></div>
+    <nav aria-label="Project">
+      <a href="https://github.com/daniellegraham/SightlineXR">Sightline XR on GitHub</a>
+      <a href="https://github.com/daniellegraham/SightlineXR/blob/main/SUPPORT.md">Support</a>
+      <a href="https://github.com/daniellegraham/SightlineXR/blob/main/PRIVACY.md">App privacy</a>
+      <a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">Licence</a>
+    </nav>
+  </div></footer>
+  <dialog aria-label="Screenshot"><button type="button" aria-label="Close"><svg class="icon cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></dialog>
+</body>
+</html>

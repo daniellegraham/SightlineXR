@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-Hans" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sightline XR 中文指南 | DCS World VR 眼动追踪与 HOTAS 座舱操作</title>
+  <meta name="description" content="在 DCS World VR 中用视线定位座舱开关，用 HOTAS 按键点击和旋转旋钮。下载 Windows 版 Sightline XR，查看 11 个支持的机型模组、OpenXR 要求和中文安装指南。">
+  <meta name="theme-color" content="#071219">
+  <link rel="canonical" href="https://daniellegraham.github.io/SightlineXR/zh/">
+  <link rel="alternate" hreflang="en" href="https://daniellegraham.github.io/SightlineXR/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://daniellegraham.github.io/SightlineXR/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://daniellegraham.github.io/SightlineXR/">
+  <link rel="icon" href="../assets/pulse.png" type="image/png">
+  <link rel="preload" href="../assets/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/sightline-xr-demo.jpg" as="image">
+  <link rel="stylesheet" href="../site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sightline XR">
+  <meta property="og:title" content="Sightline XR 中文指南 | DCS World VR 眼动追踪与 HOTAS 座舱操作">
+  <meta property="og:url" content="https://daniellegraham.github.io/SightlineXR/zh/">
+  <meta property="og:description" content="在 DCS World VR 中用视线定位座舱开关，用 HOTAS 按键点击和旋转旋钮。下载 Windows 版 Sightline XR，查看 11 个支持的机型模组、OpenXR 要求和中文安装指南。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://daniellegraham.github.io/SightlineXR/assets/sightline-xr-demo.jpg">
+  <meta property="og:image:alt" content="Sightline XR 眼动操控演示">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Sightline XR",
+  "alternateName": "Sightline XR DCS Edition",
+  "description": "在 DCS World VR 中用视线定位座舱开关，用 HOTAS 按键点击和旋转旋钮。下载 Windows 版 Sightline XR，查看 11 个支持的机型模组、OpenXR 要求和中文安装指南。",
+  "url": "https://daniellegraham.github.io/SightlineXR/zh/",
+  "operatingSystem": "Windows x64",
+  "applicationCategory": "UtilitiesApplication",
+  "softwareVersion": "1.0.0",
+  "downloadUrl": "https://github.com/daniellegraham/SightlineXR/releases/download/v1.0.0/SightlineXR-1.0.0-win-x64.zip",
+  "license": "https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md",
+  "sameAs": "https://github.com/daniellegraham/SightlineXR",
+  "author": {
+    "@type": "Person",
+    "name": "daniellegraham",
+    "url": "https://github.com/daniellegraham"
+  },
+  "image": "https://daniellegraham.github.io/SightlineXR/assets/pulse.png",
+  "screenshot": "https://daniellegraham.github.io/SightlineXR/assets/apache-pilot.png",
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "USD",
+    "url": "https://github.com/daniellegraham/SightlineXR/releases/latest"
+  }
+}
+  </script>
+  <script defer src="../preview.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="#top"><img src="../assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a>
+    <nav aria-label="主导航"><a href="#features">功能</a><a href="#aircraft">机型</a><a href="#setup">安装</a></nav>
+    <a class="language" href="../" lang="en" hreflang="en"><svg class="icon globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
+    <a class="repo" href="https://github.com/daniellegraham/SightlineXR" aria-label="在 GitHub 上查看 Sightline XR"><svg class="icon github" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.18c-3.26.7-3.95-1.4-3.95-1.4-.53-1.35-1.3-1.7-1.3-1.7-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.11-.76.4-1.28.74-1.57-2.6-.29-5.34-1.3-5.34-5.8 0-1.27.46-2.32 1.21-3.14-.12-.3-.52-1.5.12-3.11 0 0 .98-.31 3.22 1.2a11.1 11.1 0 0 1 5.86 0c2.24-1.51 3.22-1.2 3.22-1.2.64 1.61.24 2.81.12 3.11a4.5 4.5 0 0 1 1.21 3.14c0 4.51-2.74 5.5-5.35 5.79.42.37.79 1.08.79 2.17v3.23c0 .31.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div></header>
+  <main>
+    <section class="hero">
+      <div class="scene" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="intro">
+          <p class="label">DCS World VR <i></i> 眼动追踪</p>
+          <h1>Sightline <b>XR</b></h1>
+          <p class="tag">视线对准开关，手不离杆就能点击。</p>
+          <p class="summary">Sightline XR 通过 OpenXR 眼动追踪控制 DCS World VR 中的光标。看向开关或旋钮，光标就会吸附到附近的座舱控件，再用 HOTAS 按键操作。</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/daniellegraham/SightlineXR/releases/download/v1.0.0/SightlineXR-1.0.0-win-x64.zip"><svg class="icon download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 Windows 版</a>
+            <a class="button demo" href="https://www.youtube.com/watch?v=4yf47vbfIeY"><svg class="icon play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m10.1 8.6 5.3 3.4-5.3 3.4Z" fill="currentColor" stroke-width="1"/></svg>观看演示</a>
+          </div>
+          <p class="meta"><a href="https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0">v1.0.0</a><span>Windows x64</span><a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">个人非商业用途免费</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap tour" id="features">
+      <div class="tour-text">
+        <p class="label">DCS 版</p>
+        <h2>功能一览</h2>
+        <div class="options">
+          <div class="feature">
+            <button type="button" aria-label="座舱吸附" aria-pressed="true" aria-controls="view-0"><svg class="icon target" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5M1 12h5m12 0h5M12 18v5"/></svg>座舱吸附</button>
+            <p>起飞前可以查看每个座位的开关和旋钮。图中绿色圆环标出了阿帕奇驾驶员右侧显示器的亮度旋钮。</p>
+          </div>
+          <div class="feature">
+            <button type="button" aria-label="HOTAS 按键绑定" aria-pressed="false" aria-controls="view-1"><svg class="icon controls" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6h4m4 0h10M3 18h10m4 0h4M9 3v6m6 6v6M3 12h9m4 0h5m-7-3v6"/></svg>HOTAS 按键绑定</button>
+            <p>摘下头显即可把点击和滚轮操作绑定到按键或苦力帽方向，还能检查与 DCS 按键设置的冲突。</p>
+          </div>
+          <div class="feature">
+            <button type="button" aria-label="设置向导" aria-pressed="false" aria-controls="view-2"><svg class="icon tune" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 12 3 3 7-7"/></svg>设置向导</button>
+            <p>在向导中检查 DCS 目录和已安装的机型。启用集成前也可以离线预览座舱。</p>
+          </div>
+        </div>
+      </div>
+      <div class="screens">
+        <a id="view-0" class="preview" href="../assets/apache-pilot.png" aria-label="放大 座舱吸附">
+          <img src="../assets/apache-pilot.png" width="1834" height="1104" alt="Sightline XR 标出了 AH-64D 驾驶员座位的 206 个控件。" loading="lazy">
+          <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+        </a>
+        <a id="view-1" class="preview" href="../assets/controls.png" aria-label="放大 HOTAS 按键绑定">
+          <img src="../assets/controls.png" width="1160" height="800" alt="控制页面列出 11 项可绑定到键盘或摇杆的操作。" loading="lazy">
+          <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+        </a>
+        <a id="view-2" class="preview" href="../assets/welcome.png" aria-label="放大 设置向导">
+          <img src="../assets/welcome.png" width="1160" height="800" alt="Sightline XR 设置向导的五个步骤。" loading="lazy">
+          <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+        </a>
+      </div>
+    </section>
+    <section class="band" id="aircraft"><div class="wrap section">
+      <p class="label">机型支持</p>
+      <h2>支持 11 个机型模组</h2>
+      <p>下表为测试环境中各机型所有已映射座位的控件总数。阿帕奇驾驶员座位和休伊经过 VR 试用，其他映射仅做过离线检查。</p>
+      <div class="coverage">
+        <table>
+          <thead><tr><th scope="col">直升机</th><th scope="col">控件数</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">AH-64D Apache</th><td>411</td></tr>
+            <tr><th scope="row">CH-47F Chinook</th><td>933</td></tr>
+            <tr><th scope="row">Ka-50 Black Shark 2</th><td>280</td></tr>
+            <tr><th scope="row">Ka-50 Black Shark 3</th><td>281</td></tr>
+            <tr><th scope="row">OH-58D Kiowa</th><td>331</td></tr>
+            <tr><th scope="row">UH-1H Huey</th><td>193</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <thead><tr><th scope="col">固定翼飞机</th><th scope="col">控件数</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A-10C</th><td>473</td></tr>
+            <tr><th scope="row">A-10C II</th><td>486</td></tr>
+            <tr><th scope="row">F-16C Viper</th><td>288</td></tr>
+            <tr><th scope="row">F/A-18C Hornet</th><td>285</td></tr>
+            <tr><th scope="row">TF-51D Mustang</th><td>174</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <a class="go" href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/aircraft.md">查看座位和测试范围<svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </div></section>
+    <section class="wrap section setup" id="setup">
+      <div>
+        <p class="label">安装与设置</p>
+        <h2>首次飞行</h2>
+        <p>你需要 DCS World、<a href="https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0">Windows x64 版 .NET 10 桌面运行时</a>，以及能在 OpenXR 中启用眼动追踪的头显。</p>
+        <a class="go" href="https://github.com/daniellegraham/SightlineXR/releases/latest">Windows 版本和校验文件<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <ol>
+        <li><h3>解压 Windows 版 ZIP</h3>
+        <p>安装前请阅读<a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">许可协议</a>。先启动一次 DCS，再关闭游戏和启动器。把完整的 ZIP 解压到固定文件夹，运行 <strong>Sightline.exe</strong>。</p></li>
+        <li><h3>连接 DCS 并绑定 HOTAS</h3>
+        <p>确认两个 DCS 目录，选择 <strong>Enable integration</strong>。绑定 Sightline Pointer、左键和右键。将 <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/controls.md">Recenter</a> 设为 DCS 中的 VR 视角重置键。</p></li>
+        <li><h3>在 VR 中检查光标</h3>
+        <p>保持 Sightline 运行，以 OpenXR VR 模式启动 DCS 并开启 <strong>Use Mouse</strong>。进入停在地面的飞机，轻按 <strong>Sightline Pointer</strong>，确认光标位置后再点击。</p></li>
+      </ol>
+      <div class="help"><p>移动或删除 Sightline 前，请选择 <strong>Integration → Restore previous setup</strong>。</p>
+        <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/getting-started.md">完整安装说明</a>
+        <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/troubleshooting.md">故障排查</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <div><a class="brand" href="#top"><img src="../assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a><p>© 2026 @daniellegraham · 独立项目</p></div>
+    <nav aria-label="项目">
+      <a href="https://github.com/daniellegraham/SightlineXR">在 GitHub 上查看 Sightline XR</a>
+      <a href="https://github.com/daniellegraham/SightlineXR/blob/main/SUPPORT.md">支持</a>
+      <a href="https://github.com/daniellegraham/SightlineXR/blob/main/PRIVACY.md">应用隐私</a>
+      <a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">许可协议</a>
+    </nav>
+  </div></footer>
+  <dialog aria-label="截图"><button type="button" aria-label="关闭"><svg class="icon cross" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></dialog>
+</body>
+</html>
