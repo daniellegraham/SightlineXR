@@ -16,6 +16,6 @@ For a licence or permissions question, choose **Question or suggestion** and des
 
 A tested aircraft and seat report, a reproducible bug or a tutorial helps other pilots. You can also share the link to the official project page. Please keep downloads at their official location.
 
-**The DCS Edition is free for personal use.** The **Buy me a coffee** control in 1.0.0 is a visual preview. It does not take money. No donation link is active. If voluntary donations become available, they will be optional and will grant no extra features, priority support, licence rights or future simulator access.
+**The DCS Edition is free for personal use.** The **Buy me a coffee** control in 1.0.0 is a visual preview. It does not take money. The [coffee link on the project page](README.md#download) is optional. Contributions grant no extra features, priority support, licence rights or future simulator access.
 
 This is an independent project. Replies, fixes and additional aircraft cannot be guaranteed.

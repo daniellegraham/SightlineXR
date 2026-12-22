@@ -19,23 +19,27 @@ Preview your cockpit before you fly. In **Cockpit**, choose an aircraft and seat
 
 [Compare mapped seats, control counts and VR test coverage](docs/aircraft.md)
 
-## Download
+<a name="download"></a>
 
-**Version 1.0.0** · Windows x64 · OpenXR eye tracking · Free for personal, non-commercial use
+## 下载与安装
 
-Read the [proprietary freeware licence](LICENSE.md) before installing. If you accept it, open the [version 1.0.0 download page](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0). Under **Assets**, choose **`SightlineXR-1.0.0-win-x64.zip`** for the Windows app. GitHub’s automatic source archives contain only the public repository files.
+**1.0.0 版** · Windows x64 · OpenXR 眼动追踪 · 个人非商业用途免费 · [English setup guide](docs/getting-started.md)
 
-You’ll need DCS World, the [Microsoft .NET 10 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and an OpenXR headset and runtime that expose eye tracking. You can set up buttons before putting on your headset.
+安装前请先阅读[专有免费软件许可协议](LICENSE.md)。如果你同意协议条款，请打开 [1.0.0 版下载页](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0)，在 **Assets** 下下载 **`SightlineXR-1.0.0-win-x64.zip`**。GitHub 自动生成的 **Source code** 压缩包只包含公开仓库中的文件，不含 Windows 应用程序。
 
-1. Launch DCS once to create your Saved Games profile. Close DCS and its launcher.
-2. Extract the entire ZIP to a permanent folder. Run **Sightline.exe** as your usual Windows user.
-3. Confirm both DCS folders in the setup wizard. Review your aircraft and choose **Enable integration** on step 4. You can also choose **Set up later** for offline mapping.
-4. Assign **Sightline Pointer**, **Left click**, **Right click** and **Recenter**. Match Recenter to the DCS **UI Layer** assignment.
-5. Keep Sightline open, start DCS in OpenXR VR with **Use Mouse** enabled and enter a parked aircraft. Tap **Sightline Pointer**. Check the DCS cursor over a button before clicking.
+你需要安装 DCS World 和 [Microsoft .NET 10 桌面运行时（Windows x64）](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)。VR 头显和 OpenXR 运行环境都需要支持眼动追踪。戴上头显前就可以设置按键。
 
-**Manage link** appears on Overview only until integration is complete. You can always open **Integration** from the sidebar.
+1. 首次使用时，先启动一次 DCS，让它在“保存的游戏”（Saved Games）中创建配置文件夹。然后关闭 DCS 和启动器。
+2. 将 ZIP 压缩包完整解压到一个固定的文件夹，用你平时登录 Windows 的账户运行 **Sightline.exe**。
+3. 在设置向导中确认 DCS 安装目录和“保存的游戏”中的 DCS 配置目录。核对机型后，在第 4 步选择 **Enable integration**（启用集成）。如果想先离线设置按键，可以选择 **Set up later**（稍后设置）。
+4. 为 **Sightline Pointer**（眼动指针开关）、**Left click**（左键）、**Right click**（右键）和 **Recenter**（视角回正）绑定按键。**Recenter** 要与 DCS 的 **UI Layer** 中 **recenter VR Headset** 的按键保持一致。
+5. 保持 Sightline 运行，在 DCS 的 VR 设置中勾选 **Use Mouse**（使用鼠标），以 OpenXR VR 模式启动 DCS。先进入一架停在地面的飞机，轻按 **Sightline Pointer**，看向座舱里的一个按钮。确认 DCS 光标落在目标按钮上后再点击。
 
-Integration registers a per-user OpenXR layer and installs a hook in Saved Games. It leaves game installation files and DCS control bindings untouched. **Use Integration → Restore previous setup before moving or removing the app.** [See exactly what changes](docs/getting-started.md).
+完成集成后，**Overview**（概览）页面上的 **Manage link**（管理连接）快捷入口会消失。你随时可以从侧边栏打开 **Integration**（集成）页面。
+
+启用集成后，Sightline 会为当前 Windows 用户注册一个 OpenXR 层，并在“保存的游戏”目录中安装一个钩子脚本。DCS 的游戏安装文件和按键绑定均保持不变。**移动或删除 Sightline 前，请先在 Integration 页面选择 Restore previous setup（恢复原有设置）。** [查看集成会更改哪些内容](docs/getting-started.md#what-linking-changes)
+
+☕ **[送我一杯Luckin](https://ifdian.net/a/sightlineXL)**
 
 ## What you can do
 
