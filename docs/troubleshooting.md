@@ -2,6 +2,8 @@
 
 [Home](../README.md) / [First flight](getting-started.md) · [Controls](controls.md) · [Aircraft](aircraft.md) · Recovery
 
+**Beta 8** uses the DCS integration enabled by 1.0.0. If the link needs repair, close the beta and use 1.0.0 to manage it. For a headset without eye tracking, select **Tuning → Aim source → Head** in Beta 8 and skip the eye tracking checks.
+
 ## Find the first missing signal
 
 Check **Overview** and **Integration → Live diagnostics** in order. When you return to DCS after checking the desktop window, focus DCS and tap **Sightline Pointer** again.
@@ -28,7 +30,8 @@ Check **Overview** and **Integration → Live diagnostics** in order. When you r
 
 ## Update, switch profile or uninstall
 
-- **Update** — Close DCS and its launcher. Restore the previous setup in the old copy. Close Sightline and extract the new release into a separate folder. Read its licence and release notes. Start it, verify the profile, enable integration again and check assignments before flight. Keep the old download until the new version works.
+- **Switch between 1.0.0 and Beta 8** — Keep integration enabled. Close one version before starting the other. Each saves settings separately.
+- **Update a stable installation** — Close DCS and its launcher. Restore the previous setup in the old copy. Close Sightline and extract the new release into a separate folder. Read its licence and release notes. Start it, verify the profile, enable integration again and check assignments before flight. Keep the old download until the new version works.
 - **Switch profiles** — With DCS closed, reopen **Setup wizard**, choose the other Saved Games profile and confirm both paths at **Integration**. If a link needs repair, restore it before changing profiles.
 - **Remove integration** — Close DCS and its launcher. Choose **Integration → Restore previous setup**. This unregisters Sightline, re-enables any per-user OpenXR layer that Sightline paused and removes the unchanged Sightline hook. Check that Restore finished before proceeding.
 - **Remove the app** — After successful restoration, exit Sightline and remove the extracted application folder. To erase local settings, calibration, logs, imported maps and inactive link files, separately remove `%LOCALAPPDATA%\SightlineXR` if you no longer need them. Keep any backups you intend to reuse. Leave your DCS installation, Saved Games profile and shared .NET runtime in place.

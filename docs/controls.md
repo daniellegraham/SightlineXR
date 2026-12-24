@@ -4,23 +4,26 @@
 
 ## Map before flying
 
-All 11 actions start unassigned on a fresh installation. Updates keep your saved assignments.
+Stable 1.0.0 has 11 actions. [Beta 8](../README.md#try-110-beta-8) adds **Toggle aim source**. On a fresh installation all actions start unassigned.
+
+In Beta 8, go to **Tuning → Aim source** and choose **Eyes** (the default) or **Head**. Head aim uses OpenXR head tracking. Adjust the pointer to suit your seat. With **Progressive vertical offset** enabled, the vertical adjustment grows from zero at eye level to its maximum as you tilt your head down 35°. Turn it off for a fixed offset.
 
 Open **Controls** with the headset off. Choose **Assign** and press a keyboard key, joystick button or hat direction. Press **Esc** to cancel. If a switch on a different panel keeps being recorded, change **All controllers** to the device you want. Keyboard input is still available. The input monitor shows recent presses. Changes save automatically. **×** clears only the Sightline assignment.
 
-![Controls on first launch with all 11 actions ready to assign](../assets/controls.png)
+![Stable 1.0.0 on first launch with all 11 actions ready to assign](../assets/controls.png)
 
 Start with **Sightline Pointer**, **Left click** and **Right click**. For **Recenter**, use the same input you assigned in DCS.
 
 | Action | How to use it |
 | --- | --- |
-| Sightline Pointer | Tap to turn eye aiming on or off. With **Hold for temporary aim** enabled, hold for at least 0.4 seconds for momentary aiming. |
+| Sightline Pointer | Tap to turn the pointer on or off. With **Hold for temporary aim** enabled, hold for at least 0.4 seconds for momentary aiming. |
 | Left click / Right click | Press once or hold. Opposite directions of the same hat can be used independently. |
 | Middle click | Simulate pressing the mouse wheel. |
 | Wheel up / Wheel down | Press for one step. Hold to repeat when repeat is enabled. |
 | Recenter | Match the DCS recenter input. DCS recenters the view and Sightline resets its geometry. |
-| Calibrate | Start the guided eye-response check with one button. |
+| Calibrate | In Eyes mode, start the guided eye-response check with one button. |
 | Align pointer | Match the simulator cursor to seven ring positions using the physical mouse. |
+| Toggle aim source (Beta 8) | Press to switch between Eyes and Head. If the other tracking source is unavailable, your current mode stays active. |
 | Free aim | Hold to bypass snapping temporarily. |
 | Menu mode | Hold to use menu projection for an in-flight panel. |
 
@@ -38,7 +41,7 @@ The scanner uses saved changes, matching device presets and readable defaults. I
 
 ## Tune one symptom at a time
 
-Start with the headset’s calibration and a centered view. If targeting works, leave the corrections alone. Both guided routines need the VR overlay and suspend automatic mouse movement. Tap **Sightline Pointer** to cancel. Failed validation keeps your previous values.
+For Eyes mode, start with the headset’s calibration and a centered view. If targeting works, leave the corrections alone. Both guided routines need the VR overlay and suspend automatic mouse movement. Tap **Sightline Pointer** to cancel. Failed validation keeps your previous values.
 
 | Symptom | First adjustment |
 | --- | --- |

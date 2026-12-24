@@ -2,6 +2,8 @@
 
 [Home](../README.md) / Setup · [Controls](controls.md) · [Aircraft](aircraft.md) · [Recovery](troubleshooting.md)
 
+This guide covers **stable 1.0.0**. To [try Beta 8](../README.md#try-110-beta-8) without eye tracking, use 1.0.0 through **Enable integration** in step 4. Close 1.0.0, leave the link enabled and switch to the beta. The eye tracking requirements below apply to Eyes mode.
+
 ## Before the headset goes on
 
 - Use 64-bit Windows with DCS World and the [x64 .NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Run DCS at least once to create a Saved Games profile.

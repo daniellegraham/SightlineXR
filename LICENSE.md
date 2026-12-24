@@ -1,7 +1,7 @@
 # Sightline XR · DCS Edition
 ## Proprietary freeware licence
 
-**Licence version 1.0 · Supplied with Sightline XR 1.0.0**  
+**Licence version 1.0 · Supplied with Sightline XR 1.0.0 and 1.1.0 Beta 8**<br>
 Copyright © 2026 @daniellegraham. All rights reserved except as expressly granted below.
 
 ### 1. Scope and acceptance

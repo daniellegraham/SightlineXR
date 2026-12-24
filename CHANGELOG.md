@@ -2,6 +2,16 @@
 
 [Home](README.md) · [Upgrade instructions](docs/troubleshooting.md) · [Known coverage limits](docs/aircraft.md)
 
+## 1.1.0 Beta 8 · Pre-release
+
+[Beta 8 release and Windows download](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.8) · Requires the DCS integration from [1.0.0](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0).
+
+- **Head aim** — Aim at cockpit controls by turning your head, even without eye tracking. Adjust the pointer position to suit your seat. Bind **Toggle aim source** to switch between Eyes and Head in flight with one press.
+- **Progressive vertical offset** — Reach lower panels with less head movement. The pointer stays level when you look straight ahead and gradually moves lower as you tilt your head down. With the default settings, tilt your head down **35°** to aim **55° below eye level**.
+- **Steady free aim** — The pointer jitters less between controls in Eyes mode. In simulated tests, Steady free aim reduced stationary cursor error by **more than 50%**.
+- **Apache improvement** — Snap to a softkey, then glance at its label on the screen. The pointer stays on the button so you can read the command before clicking.
+- **Reliability** — If the other tracking source is unavailable, Sightline keeps your current mode. Switching releases held clicks and stops scrolling so those actions can’t carry over to a new control.
+
 ## 1.0.0
 
 - New profiles start with all 11 controls unassigned. Choose your own inputs in **Controls**. Existing assignments are preserved.
