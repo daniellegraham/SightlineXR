@@ -60,11 +60,14 @@ nav, .language, .repo { font-size: 15px; font-weight: 650; color: #d1dce2; }
 h1 { font-size: clamp(60px, 7.55vw, 105px); line-height: 1.1; font-weight: 800; letter-spacing: -.068em; margin: 0 0 21px -.045em; }
 .tag { font-size: clamp(20px, 1.78vw, 26px); font-weight: 700; letter-spacing: -.028em; line-height: 1.35; }
 .summary { max-width: 505px; color: #c1cfd5; font-size: clamp(16px, 1.26vw, 18px); margin-top: 15px; line-height: 1.72; }
-.actions { margin-top: 33px; gap: 14px; flex-wrap: wrap; }
+.actions { margin-top: 33px; gap: 12px; flex-wrap: wrap; }
+.actions .button { flex: 1 0 auto; gap: 8px; padding-inline: 10px; }
 .button { gap: 11px; padding: 0 23px; min-height: 54px; border-radius: 8px; font-weight: 800; justify-content: center; font-size: 16px; letter-spacing: -.01em; }
 .primary { background: var(--accent); color: #052420; }
 .primary:hover { color: #001a16; background: #99f5df; }
-.primary .icon { stroke-width: 2.25; }
+.beta { background: #ffc56b; color: #291b05; }
+.beta:hover { background: #ffda9a; color: #1d1304; }
+.button .download { stroke-width: 2.25; }
 .demo { border: 1px solid #536168; background: #07161ba6; }
 .demo .icon { width: 21px; height: 21px; }
 .meta { font-size: 13px; gap: 12px; color: #a9b9c1; margin-top: 17px; }
@@ -155,6 +158,9 @@ footer nav { flex-wrap: wrap; font-size: 14px; }
 @media (min-width: 1850px) {
   .scene { right: calc((100% - 1850px) / 2); mask-image: linear-gradient(to left, transparent, black 18%); }
 }
+@media (min-width: 761px) and (max-width: 1250px) {
+  .actions .button { font-size: 15px; gap: 7px; padding-inline: 8px; }
+}
 @media (max-width: 1140px) {
   .wrap { width: 89%; }
   .intro { width: 54%; }
@@ -208,7 +214,7 @@ footer nav { flex-wrap: wrap; font-size: 14px; }
   .brand { font-size: 18px; gap: 6px; }
   .brand img { width: 28px; }
   .repo { border: 0; padding-inline: 0; gap: 5px; }
-  .actions a { flex: 1 0 auto; gap: 7px; padding-inline: 8px; }
+  .actions .button { gap: 7px; padding-inline: 8px; }
   .button .icon { width: 18px; }
   .tag { font-size: 4.43vw; }
   .meta { justify-content: center; }
