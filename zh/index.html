@@ -57,7 +57,7 @@
 <body>
   <header><div class="wrap bar">
     <a class="brand" href="#top"><img src="../assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a>
-    <nav aria-label="主导航"><a href="#features">功能</a><a href="#aircraft">机型</a><a href="#setup">安装</a></nav>
+    <nav aria-label="主导航"><a href="#features">功能</a><a href="#aircraft">机型</a><a href="#setup">安装</a><a href="#cockpit-controls">操作指南</a></nav>
     <a class="language" href="../" lang="en" hreflang="en"><svg class="icon globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
     <a class="repo" href="https://github.com/daniellegraham/SightlineXR" aria-label="在 GitHub 上查看 Sightline XR"><svg class="icon github" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.18c-3.26.7-3.95-1.4-3.95-1.4-.53-1.35-1.3-1.7-1.3-1.7-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.11-.76.4-1.28.74-1.57-2.6-.29-5.34-1.3-5.34-5.8 0-1.27.46-2.32 1.21-3.14-.12-.3-.52-1.5.12-3.11 0 0 .98-.31 3.22 1.2a11.1 11.1 0 0 1 5.86 0c2.24-1.51 3.22-1.2 3.22-1.2.64 1.61.24 2.81.12 3.11a4.5 4.5 0 0 1 1.21 3.14c0 4.51-2.74 5.5-5.35 5.79.42.37.79 1.08.79 2.17v3.23c0 .31.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
   </div></header>
@@ -161,6 +161,33 @@
         <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/troubleshooting.md">故障排查</a>
       </div>
     </section>
+    <div class="band">
+      <section class="wrap section setup cockpit-guide" id="cockpit-controls" aria-labelledby="guide-title">
+        <div>
+          <p class="label">座舱操作指南</p>
+          <h2 id="guide-title">如何在 DCS World VR 中用眼动追踪操作座舱开关？</h2>
+          <p>Sightline XR 让座舱光标跟随视线移动，按下 HOTAS 按键才会点击。扫视仪表时，不用担心误触开关。头显和 OpenXR 运行时都需要支持眼动追踪。</p>
+          <a class="go" href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/controls.md">按键绑定与校准（英文） ↗</a>
+        </div>
+        <ol>
+          <li>
+            <h3>绑定 HOTAS 按键</h3>
+            <p>一个<strong>四向苦力帽（帽形开关）</strong>就能控制鼠标左右键和滚轮。在 Sightline 的 <strong>Controls</strong> 页面，可以按下面的示例绑定四个方向。</p>
+            <dl class="hat-map">
+              <div><dt><span aria-hidden="true">←</span> 向左</dt><dd>Left click（左键）</dd></div>
+              <div><dt><span aria-hidden="true">→</span> 向右</dt><dd>Right click（右键）</dd></div>
+              <div><dt><span aria-hidden="true">↑</span> 向上</dt><dd>Wheel up（滚轮向上）</dd></div>
+              <div><dt><span aria-hidden="true">↓</span> 向下</dt><dd>Wheel down（滚轮向下）</dd></div>
+            </dl>
+            <p>另选一个按键绑定 <strong>Sightline Pointer</strong>，用来开启或关闭视线瞄准。</p>
+          </li>
+          <li><h3>试着拨动座舱开关</h3>
+          <p>让飞机停在地面，确保 DCS 没有暂停。轻按 <strong>Sightline Pointer</strong>，看向一个开关。确认 DCS 光标落在开关上，再向左或向右拨动苦力帽，模拟鼠标左键或右键点击。如果光标吸附到了旁边的控件，按住 <strong>Free aim</strong> 即可暂时取消吸附。</p></li>
+          <li><h3>调节阿帕奇的显示器亮度</h3>
+          <p>坐在 AH-64D 驾驶员座位上，看向右侧多用途显示器（MPD）的亮度旋钮。向上或向下拨一下苦力帽，亮度就会调整一格，双手可以一直放在驾驶杆和油门上。</p></li>
+        </ol>
+      </section>
+    </div>
   </main>
   <footer><div class="wrap">
     <div><a class="brand" href="#top"><img src="../assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a><p>© 2026 @daniellegraham · 独立项目</p></div>

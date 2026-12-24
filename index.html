@@ -58,7 +58,7 @@
 <body>
   <header><div class="wrap bar">
     <a class="brand" href="#top"><img src="./assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a>
-    <nav aria-label="Main"><a href="#features">Features</a><a href="#aircraft">Aircraft</a><a href="#setup">Setup</a></nav>
+    <nav aria-label="Main"><a href="#features">Features</a><a href="#aircraft">Aircraft</a><a href="#setup">Setup</a><a href="#cockpit-controls">Guide</a></nav>
     <a class="language" href="./zh/" lang="zh-Hans" hreflang="zh-Hans"><svg class="icon globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>中文</a>
     <a class="repo" href="https://github.com/daniellegraham/SightlineXR" aria-label="Sightline XR on GitHub"><svg class="icon github" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.18c-3.26.7-3.95-1.4-3.95-1.4-.53-1.35-1.3-1.7-1.3-1.7-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.11-.76.4-1.28.74-1.57-2.6-.29-5.34-1.3-5.34-5.8 0-1.27.46-2.32 1.21-3.14-.12-.3-.52-1.5.12-3.11 0 0 .98-.31 3.22 1.2a11.1 11.1 0 0 1 5.86 0c2.24-1.51 3.22-1.2 3.22-1.2.64 1.61.24 2.81.12 3.11a4.5 4.5 0 0 1 1.21 3.14c0 4.51-2.74 5.5-5.35 5.79.42.37.79 1.08.79 2.17v3.23c0 .31.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
   </div></header>
@@ -162,6 +162,33 @@
         <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/troubleshooting.md">Troubleshooting</a>
       </div>
     </section>
+    <div class="band">
+      <section class="wrap section setup cockpit-guide" id="cockpit-controls" aria-labelledby="guide-title">
+        <div>
+          <p class="label">Cockpit guide</p>
+          <h2 id="guide-title">How to click switches with eye tracking in DCS World VR</h2>
+          <p>Sightline XR moves the cockpit cursor where you look. Your HOTAS sends the click, so you can scan the instruments without flipping a switch. You’ll need a VR headset and an OpenXR runtime that provide eye tracking.</p>
+          <a class="go" href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/controls.md">Controls and calibration ↗</a>
+        </div>
+        <ol>
+          <li>
+            <h3>Set up your HOTAS</h3>
+            <p>Here’s one way to use a single <strong>four-way hat switch</strong> for clicks and scrolling. In Sightline’s <strong>Controls</strong>, assign each direction to the matching action below.</p>
+            <dl class="hat-map">
+              <div><dt><span aria-hidden="true">←</span> Left</dt><dd>Left click</dd></div>
+              <div><dt><span aria-hidden="true">→</span> Right</dt><dd>Right click</dd></div>
+              <div><dt><span aria-hidden="true">↑</span> Up</dt><dd>Wheel up</dd></div>
+              <div><dt><span aria-hidden="true">↓</span> Down</dt><dd>Wheel down</dd></div>
+            </dl>
+            <p>Assign <strong>Sightline Pointer</strong> to a separate button to turn eye aiming on or off.</p>
+          </li>
+          <li><h3>Try a cockpit switch</h3>
+          <p>With the aircraft parked and DCS unpaused, tap <strong>Sightline Pointer</strong>. Look at a switch and check that the DCS cursor is on it. Push the hat left or right to click. If the cursor snaps to a nearby control, hold <strong>Free aim</strong> to bypass snapping.</p></li>
+          <li><h3>Adjust the Apache’s display brightness</h3>
+          <p>From the AH-64D pilot seat, look at the brightness knob on the right multipurpose display (MPD). Tap the hat up or down to adjust brightness one step at a time, keeping your hands on the stick and throttle.</p></li>
+        </ol>
+      </section>
+    </div>
   </main>
   <footer><div class="wrap">
     <div><a class="brand" href="#top"><img src="./assets/pulse.png" width="36" height="36" alt=""><span>Sightline <b>XR</b></span></a><p>© 2026 @daniellegraham · Independent project</p></div>
