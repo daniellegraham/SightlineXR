@@ -99,7 +99,7 @@ body:has(dialog[open]) { overflow: hidden; }
   color: var(--accent); text-decoration: underline; text-underline-offset: .2em;
 }
 .summary a:hover, .beta-release p a:hover { color: var(--ink); }
-#beta-8 { border-top: 0; }
+#beta-9 { border-top: 0; }
 .beta-release { display: flex; align-items: center; justify-content: space-between; gap: 42px; padding-block: clamp(34px, 4vw, 58px); }
 .beta-release > div { max-width: 780px; }
 .beta-release .label { margin-bottom: 11px; }
@@ -125,6 +125,7 @@ td { font: 15px var(--mono); color: var(--body); }
 .go:hover { color: white; }
 .setup { grid-template-columns: 36% 1fr; }
 .setup .go { margin-top: 24px; }
+.setup .go + .go { margin-top: 8px; }
 .setup ol { padding: 0; list-style: none; counter-reset: step; }
 .setup li { position: relative; padding-left: 52px; counter-increment: step; }
 .setup li::before { content: counter(step, decimal-leading-zero); position: absolute; top: 1px; left: 0; color: var(--accent); font: 500 18px var(--mono); }
