@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sightline XR for DCS World VR | Eye Tracking &amp; HOTAS Controls</title>
-  <meta name="description" content="Use eye tracking to aim at DCS World VR cockpit controls and click with your HOTAS. Download Sightline XR for Windows, see 11 supported modules and get setup help.">
+  <title>Sightline XR for DCS World VR | Eye Tracking, Head Aim &amp; HOTAS</title>
+  <meta name="description" content="Aim at DCS World VR cockpit controls and click with your HOTAS. Download stable 1.0.0 for eye tracking or try Head aim in 1.1.0 Beta 8 on Windows x64.">
   <meta name="google-site-verification" content="nSAhGSbTzHMQAe6OKMfKte8ZQj5qmhVRfBwm0ObFOmk">
   <meta name="theme-color" content="#071219">
   <link rel="canonical" href="https://daniellegraham.github.io/SightlineXR/">
@@ -14,12 +14,12 @@
   <link rel="icon" href="./assets/pulse.png" type="image/png">
   <link rel="preload" href="./assets/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/sightline-xr-demo.jpg" as="image">
-  <link rel="stylesheet" href="./site.css">
+  <link rel="stylesheet" href="./site.css?v=beta8">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sightline XR">
-  <meta property="og:title" content="Sightline XR for DCS World VR | Eye Tracking &amp; HOTAS Controls">
+  <meta property="og:title" content="Sightline XR for DCS World VR | Eye Tracking, Head Aim &amp; HOTAS">
   <meta property="og:url" content="https://daniellegraham.github.io/SightlineXR/">
-  <meta property="og:description" content="Use eye tracking to aim at DCS World VR cockpit controls and click with your HOTAS. Download Sightline XR for Windows, see 11 supported modules and get setup help.">
+  <meta property="og:description" content="Aim at DCS World VR cockpit controls and click with your HOTAS. Download stable 1.0.0 for eye tracking or try Head aim in 1.1.0 Beta 8 on Windows x64.">
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://daniellegraham.github.io/SightlineXR/assets/sightline-xr-demo.jpg">
   <meta property="og:image:alt" content="Sightline XR eye control demonstration in DCS VR">
@@ -30,7 +30,7 @@
   "@type": "SoftwareApplication",
   "name": "Sightline XR",
   "alternateName": "Sightline XR DCS Edition",
-  "description": "Use eye tracking to aim at DCS World VR cockpit controls and click with your HOTAS. Download Sightline XR for Windows, see 11 supported modules and get setup help.",
+  "description": "Aim at DCS World VR cockpit controls and click with your HOTAS. Download stable 1.0.0 for eye tracking or try Head aim in 1.1.0 Beta 8 on Windows x64.",
   "url": "https://daniellegraham.github.io/SightlineXR/",
   "operatingSystem": "Windows x64",
   "applicationCategory": "UtilitiesApplication",
@@ -67,16 +67,28 @@
       <div class="scene" aria-hidden="true"></div>
       <div class="wrap">
         <div class="intro">
-          <p class="label">DCS World VR <i></i> Eye tracking</p>
+          <p class="label">DCS World VR <i></i> OpenXR</p>
           <h1>Sightline <b>XR</b></h1>
-          <p class="tag">Look at a switch. Click with your HOTAS.</p>
-          <p class="summary">Sightline XR uses OpenXR eye tracking to move your cursor in DCS World VR. It snaps to nearby cockpit controls so you can flip switches and turn knobs without reaching for a mouse.</p>
+          <p class="tag">Aim with your eyes or head. Click with your HOTAS.</p>
+          <p class="summary">Sightline XR snaps your cursor to cockpit switches and knobs in DCS World VR. Use eye tracking in stable 1.0.0, or try <a href="#beta-8">Head aim in Beta 8</a> without an eye tracker.</p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/daniellegraham/SightlineXR/releases/download/v1.0.0/SightlineXR-1.0.0-win-x64.zip"><svg class="icon download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download for Windows</a>
+            <a class="button primary" href="https://github.com/daniellegraham/SightlineXR/releases/download/v1.0.0/SightlineXR-1.0.0-win-x64.zip"><svg class="icon download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download 1.0.0</a>
             <a class="button demo" href="https://www.youtube.com/watch?v=4yf47vbfIeY"><svg class="icon play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m10.1 8.6 5.3 3.4-5.3 3.4Z" fill="currentColor" stroke-width="1"/></svg>Watch demo</a>
           </div>
-          <p class="meta"><a href="https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0">v1.0.0</a><span>Windows x64</span><a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">Free for personal use</a></p>
+          <p class="meta"><a href="https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0">Stable</a><span>Windows x64</span><a href="https://github.com/daniellegraham/SightlineXR/blob/main/LICENSE.md">Free for personal use</a></p>
         </div>
+      </div>
+    </section>
+    <section class="band" id="beta-8" aria-labelledby="beta-title">
+      <div class="wrap beta-release">
+        <div>
+          <p class="label">1.1.0 Beta 8 <i></i> Pre-release</p>
+          <h2 id="beta-title">Head aim without eye tracking</h2>
+          <p>Turn your head to aim. Adjust the pointer to suit your seat, or bind a button to switch between Eyes and Head in flight.</p>
+          <p>First, <a href="#setup">enable DCS integration in 1.0.0</a>. You can do this without eye tracking. Close 1.0.0, leave the link enabled and extract Beta 8 to a separate folder. Open the beta and select <strong>Tuning → Aim source → Head</strong>.</p>
+          <p class="beta-feedback">Quest 3 and PICO 4 compatibility is still unconfirmed. <a href="https://github.com/daniellegraham/SightlineXR/issues/new/choose">Tell us how aiming, clicking and scrolling work for you</a>.</p>
+        </div>
+        <a class="button demo" href="https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.8">Get Beta 8 <span aria-hidden="true">↗</span></a>
       </div>
     </section>
     <section class="wrap tour" id="features">
@@ -93,8 +105,8 @@
             <p>Assign clicks and wheel steps to buttons or hat directions with your headset off. Check for conflicts with your saved DCS bindings.</p>
           </div>
           <div class="feature">
-            <button type="button" aria-label="Guided setup" aria-pressed="false" aria-controls="view-2"><svg class="icon tune" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 12 3 3 7-7"/></svg>Guided setup</button>
-            <p>Check your DCS folders and installed aircraft in the setup wizard. You can explore the cockpit map offline before enabling integration.</p>
+            <button type="button" aria-label="Head aim · Beta 8" aria-pressed="false" aria-controls="view-2"><svg class="icon tune" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 12 3 3 7-7"/></svg>Head aim · Beta 8</button>
+            <p>Reach lower panels with less head movement. Progressive vertical offset keeps the pointer level when you look straight ahead. By default, tilting your head down 35° aims 55° below eye level.</p>
           </div>
         </div>
       </div>
@@ -104,11 +116,11 @@
           <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
         </a>
         <a id="view-1" class="preview" href="./assets/controls.png" aria-label="Enlarge HOTAS bindings">
-          <img src="./assets/controls.png" width="1160" height="800" alt="The Controls page with 11 actions ready for keyboard or joystick assignment." loading="lazy">
+          <img src="./assets/controls.png" width="1160" height="800" alt="The 1.0.0 Controls page with 11 actions ready for keyboard or joystick assignment." loading="lazy">
           <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
         </a>
-        <a id="view-2" class="preview" href="./assets/welcome.png" aria-label="Enlarge Guided setup">
-          <img src="./assets/welcome.png" width="1160" height="800" alt="The five steps in the Sightline XR setup wizard." loading="lazy">
+        <a id="view-2" class="preview" href="./assets/head-aim.png" aria-label="Enlarge Head aim · Beta 8">
+          <img src="./assets/head-aim.png" width="900" height="401" alt="Beta 8 Head aim settings with progressive vertical offset and pointer position sliders." loading="lazy">
           <svg class="icon expand" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
         </a>
       </div>
@@ -145,8 +157,8 @@
     <section class="wrap section setup" id="setup">
       <div>
         <p class="label">Setup</p>
-        <h2>Your first flight</h2>
-        <p>You’ll need DCS World, the <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0">.NET 10 Desktop Runtime for Windows x64</a> and a headset with eye tracking enabled in OpenXR.</p>
+        <h2>Your first flight with 1.0.0</h2>
+        <p>You’ll need DCS World, the <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0">.NET 10 Desktop Runtime for Windows x64</a> and an OpenXR headset. Flying with 1.0.0 requires eye tracking. For <a href="#beta-8">Beta 8 Head aim</a>, switch to the beta after enabling integration in step 2.</p>
         <a class="go" href="https://github.com/daniellegraham/SightlineXR/releases/latest">Windows release and checksum<svg class="icon external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       </div>
       <ol>
@@ -157,7 +169,7 @@
         <li><h3>Check the cursor in VR</h3>
         <p>Keep Sightline open. Start DCS in OpenXR VR with <strong>Use Mouse</strong> enabled. In a parked aircraft, tap <strong>Sightline Pointer</strong> and check the cursor before clicking.</p></li>
       </ol>
-      <div class="help"><p>Before moving or removing Sightline, choose <strong>Integration → Restore previous setup</strong>.</p>
+      <div class="help"><p>Before moving or removing 1.0.0, choose <strong>Integration → Restore previous setup</strong>.</p>
         <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/getting-started.md">Full setup guide</a>
         <a href="https://github.com/daniellegraham/SightlineXR/blob/main/docs/troubleshooting.md">Troubleshooting</a>
       </div>
