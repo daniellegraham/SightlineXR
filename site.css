@@ -98,6 +98,7 @@ dialog::backdrop { background: #020809e8; }
 dialog img { max-height: 94dvh; object-fit: contain; width: auto; }
 body:has(dialog[open]) { overflow: hidden; }
 .band { background: #0c1b24; border-block: 1px solid var(--line); }
+.summary a, .setup a[href="#beta-9"] { white-space: nowrap; }
 .summary a, .beta-release p a {
   color: var(--accent); text-decoration: underline; text-underline-offset: .2em;
 }
@@ -158,6 +159,9 @@ footer nav { flex-wrap: wrap; font-size: 14px; }
 @media (min-width: 1850px) {
   .scene { right: calc((100% - 1850px) / 2); mask-image: linear-gradient(to left, transparent, black 18%); }
 }
+@media (min-width: 1024px) {
+  .actions { width: 106%; max-width: 590px; }
+}
 @media (min-width: 761px) and (max-width: 1250px) {
   .actions .button { font-size: 15px; gap: 7px; padding-inline: 8px; }
 }
@@ -214,7 +218,7 @@ footer nav { flex-wrap: wrap; font-size: 14px; }
   .brand { font-size: 18px; gap: 6px; }
   .brand img { width: 28px; }
   .repo { border: 0; padding-inline: 0; gap: 5px; }
-  .actions .button { gap: 7px; padding-inline: 8px; }
+  .actions .button { gap: 6px; padding-inline: 5px; }
   .button .icon { width: 18px; }
   .tag { font-size: 4.43vw; }
   .meta { justify-content: center; }
