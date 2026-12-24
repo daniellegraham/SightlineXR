@@ -4,9 +4,9 @@
 
 ## Map before flying
 
-Stable 1.0.0 has 11 actions. [Beta 8](../README.md#try-110-beta-8) adds **Toggle aim source**. On a fresh installation all actions start unassigned.
+Stable 1.0.0 has 11 actions. [Beta 9](../README.md#try-110-beta-9) includes **Toggle aim source**. On a fresh installation all actions start unassigned.
 
-In Beta 8, go to **Tuning → Aim source** and choose **Eyes** (the default) or **Head**. Head aim uses OpenXR head tracking. Adjust the pointer to suit your seat. With **Progressive vertical offset** enabled, the vertical adjustment grows from zero at eye level to its maximum as you tilt your head down 35°. Turn it off for a fixed offset.
+In Beta 9, go to **Tuning → Aim source** and choose **Eyes** (the default) or **Head**. Head aim uses OpenXR head tracking. Adjust the pointer to suit your seat. With **Progressive vertical offset** enabled, the vertical adjustment grows from zero at eye level to its maximum as you tilt your head down 35°. Turn it off for a fixed offset.
 
 Open **Controls** with the headset off. Choose **Assign** and press a keyboard key, joystick button or hat direction. Press **Esc** to cancel. If a switch on a different panel keeps being recorded, change **All controllers** to the device you want. Keyboard input is still available. The input monitor shows recent presses. Changes save automatically. **×** clears only the Sightline assignment.
 
@@ -23,7 +23,7 @@ Start with **Sightline Pointer**, **Left click** and **Right click**. For **Rece
 | Recenter | Match the DCS recenter input. DCS recenters the view and Sightline resets its geometry. |
 | Calibrate | In Eyes mode, start the guided eye-response check with one button. |
 | Align pointer | Match the simulator cursor to seven ring positions using the physical mouse. |
-| Toggle aim source (Beta 8) | Press to switch between Eyes and Head. If the other tracking source is unavailable, your current mode stays active. |
+| Toggle aim source (Beta 9) | Press to switch between Eyes and Head. If the other tracking source is unavailable, your current mode stays active. |
 | Free aim | Hold to bypass snapping temporarily. |
 | Menu mode | Hold to use menu projection for an in-flight panel. |
 

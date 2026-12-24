@@ -5,7 +5,7 @@
 | Windows x64 | How to aim |
 | --- | --- |
 | **[1.0.0 · Stable](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0)** | Aim with OpenXR eye tracking. This is the recommended release for eye tracking. |
-| **[1.1.0 Beta 8 · Pre-release](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.8)** | Aim with your head, even without eye tracking, or switch between Eyes and Head in flight. Requires the DCS integration from 1.0.0. |
+| **[1.1.0 Beta 9 · Pre-release](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.9)** | Aim with your head, even without eye tracking, or switch between Eyes and Head in flight. **Standalone download.** No previous version required. |
 
 [Free for personal use](LICENSE.md) · [11 supported modules](docs/aircraft.md) · [First flight](docs/getting-started.md) · [Controls](docs/controls.md) · [Release notes](CHANGELOG.md)
 
@@ -28,13 +28,16 @@ Preview your cockpit before you fly. In **Cockpit**, choose an aircraft and seat
 
 ## Download
 
-### Try 1.1.0 Beta 8
+### Try 1.1.0 Beta 9
 
-1. If you already linked DCS in [1.0.0](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0), leave that link enabled. Otherwise follow steps 1–3 under **Stable 1.0.0** below and choose **Enable integration**. You can do this without eye tracking.
-2. Close 1.0.0. Download **`SightlineXR-1.1.0-beta.8-win-x64.zip`** from the [Beta 8 release](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.8), verify its SHA-256 checksum and extract it to a separate folder. Keep the 1.0.0 folder in place.
-3. Launch **Sightline.exe** from the beta folder. For head tracking, select **Tuning → Aim source → Head**. Check your bindings under **Controls** before starting DCS. You can skip eye calibration in Head mode.
+**Start with Beta 9 directly.** You need DCS World, Windows x64, an OpenXR headset and the [x64 .NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Head aim works without eye tracking.
 
-Beta 8 saves its settings separately. To return to stable, close Beta 8 and reopen 1.0.0. Leave the integration enabled when switching versions.
+1. Launch DCS once to create your Saved Games profile. Close DCS, its launcher and any running copy of Sightline XR.
+2. Review the [licence](LICENSE.md). Under **Assets** on the [Beta 9 release page](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.9), download **`SightlineXR-1.1.0-beta.9-win-x64.zip`** and its `.sha256` file. [Check the download](docs/getting-started.md), extract it to its own folder and run **Sightline.exe**.
+3. Confirm the DCS folders. Choose **Head** if you have no eye tracking, then select **Enable integration** and confirm. If DCS is already linked, keep the link and choose **Tuning → Aim source** to change modes.
+4. In **Controls**, assign **Sightline Pointer**, **Left click**, **Right click** and **Recenter**. Keep Sightline running, launch DCS in OpenXR VR with **Use Mouse** enabled and check the cursor in a parked aircraft.
+
+**Upgrading from 1.0.0 or Beta 8?** Beta 9 imports your most recent available beta profile or falls back to your 1.0.0 settings. It saves changes separately. To switch back, close Beta 9 and reopen the previous version. Leave the link enabled. **Restore previous setup** removes the shared DCS link for all versions.
 
 **Testing with a Quest 3 or PICO 4?** Head aim is still awaiting confirmation on these headsets. Please [share your results on GitHub](https://github.com/daniellegraham/SightlineXR/issues/new/choose), even if everything works. Include your headset, OpenXR runtime and whether you could aim, click and scroll in the cockpit.
 
@@ -54,17 +57,20 @@ Both versions require DCS World, the [Microsoft .NET 10 Desktop Runtime for Wind
 
 **Manage link** appears on Overview only until integration is complete. You can always open **Integration** from the sidebar.
 
-Integration registers a per-user OpenXR layer and installs a hook in Saved Games. It leaves game installation files and DCS control bindings untouched. **Use Integration → Restore previous setup before moving or removing the app.** [See exactly what changes](docs/getting-started.md).
+Integration registers a per-user OpenXR layer and installs a hook in Saved Games. It leaves game installation files and DCS control bindings untouched. **Use Integration → Restore previous setup when removing Sightline XR completely.** Leave the link enabled when switching versions. [See exactly what changes](docs/getting-started.md).
 
 ## 下载与安装
 
-### 试用 1.1.0 Beta 8
+### 试用 1.1.0 Beta 9
 
-1. 如果已在 [1.0.0 稳定版](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0) 中启用 DCS 集成，请保持启用。首次使用时，请先完成下方稳定版的第 1 至 3 步，选择 **Enable integration**。这一步无需眼动追踪。
-2. 关闭稳定版，从 [Beta 8 发布页](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.8) 下载 **`SightlineXR-1.1.0-beta.8-win-x64.zip`**，核对 SHA-256 校验值后解压到单独的文件夹。请保留原来的稳定版文件夹。
-3. 打开测试版的 **Sightline.exe**，在 **Tuning → Aim source** 中选择 **Head**（头部瞄准），再到 **Controls** 检查按键。头部瞄准无需眼动校准。
+**可以直接安装 Beta 9，无需先安装 1.0.0。** 你需要 DCS World、Windows x64、OpenXR 头显和 [x64 版 .NET 10 桌面运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)。头部瞄准无需眼动追踪。
 
-测试版单独保存设置。要切回稳定版，关闭测试版后重新打开 1.0.0 即可，无需解除集成。
+1. 首次使用时，先启动一次 DCS 以创建配置文件夹。关闭 DCS、启动器和正在运行的 Sightline XR。
+2. 阅读[许可协议](LICENSE.md)，在 [Beta 9 发布页](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.9) 的 **Assets** 下下载 **`SightlineXR-1.1.0-beta.9-win-x64.zip`** 和对应的 `.sha256` 文件。核对校验值后，完整解压到单独的文件夹，运行 **Sightline.exe**。
+3. 确认 DCS 目录。没有眼动追踪时请选择 **Head**（头部瞄准），然后选择 **Enable integration** 并确认。如果已连接 DCS，请保留现有连接，可在 **Tuning → Aim source** 中切换瞄准方式。
+4. 在 **Controls** 中设置指针开关、左键、右键和视角回正。保持 Sightline 运行，在 DCS 中启用 **Use Mouse**，以 OpenXR VR 模式进入停在地面的飞机，检查光标位置。
+
+**从 1.0.0 或 Beta 8 升级？** Beta 9 会优先导入已有的最新测试版设置，否则会读取 1.0.0 的设置。新设置单独保存。要切回旧版本，关闭 Beta 9 再打开旧版即可。请保持集成启用。**Restore previous setup** 会移除所有版本共用的 DCS 连接。
 
 **使用 Quest 3 或 PICO 4？** 这两款头显的兼容性还有待用户验证。欢迎[在 GitHub 上反馈](https://github.com/daniellegraham/SightlineXR/issues/new/choose)你的头显型号、OpenXR 运行时，以及能否在座舱内正常瞄准、点击和滚动。使用顺利也欢迎告诉我们。
 
@@ -84,7 +90,7 @@ Integration registers a per-user OpenXR layer and installs a hook in Saved Games
 
 完成集成后，**Overview**（概览）页面上的 **Manage link**（管理连接）快捷入口会消失。你随时可以从侧边栏打开 **Integration**（集成）页面。
 
-启用集成后，Sightline 会为当前 Windows 用户注册一个 OpenXR 层，并在“保存的游戏”目录中安装一个钩子脚本。DCS 的游戏安装文件和按键绑定均保持不变。**移动或删除 Sightline 前，请先在 Integration 页面选择 Restore previous setup（恢复原有设置）。** [查看集成会更改哪些内容](docs/getting-started.md#what-linking-changes)
+启用集成后，Sightline 会为当前 Windows 用户注册一个 OpenXR 层，并在“保存的游戏”目录中安装一个钩子脚本。DCS 的游戏安装文件和按键绑定均保持不变。**彻底卸载 Sightline 前，请先在 Integration 页面选择 Restore previous setup（恢复原有设置）。** 切换版本时请保留连接。 [查看集成会更改哪些内容](docs/getting-started.md#what-linking-changes)
 
 ☕ **[送我一杯Luckin](https://ifdian.net/a/sightlineXL)**
 
@@ -95,8 +101,8 @@ Integration registers a per-user OpenXR layer and installs a hook in Saved Games
 | **Overview** | Check the DCS process, configured OpenXR runtime, live VR session, tracking and cockpit alignment separately. |
 | **Controls** | Assign keyboard keys, joystick buttons and hat directions offline. Check DCS matches across profiles, including seats and global commands. |
 | **Cockpit** | Review 11 supported module entries, inspect available seats and try snapping on the map. [See which seats have been flown in VR](docs/aircraft.md). |
-| **Tuning** | Set snap radius, smoothing and pointer auto-off. Beta 8 also lets you adjust where Head aim points. |
-| **Integration** | Use 1.0.0 to enable or restore integration. Review live diagnostics if the pointer stops responding. |
+| **Tuning** | Set snap radius, smoothing and pointer auto-off. Beta 9 also lets you adjust where Head aim points. |
+| **Integration** | Enable or restore the shared DCS link in 1.0.0 or Beta 9. Review live diagnostics if the pointer stops responding. |
 
 ## Can I share it?
 

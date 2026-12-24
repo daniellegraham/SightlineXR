@@ -2,24 +2,35 @@
 
 [Home](../README.md) / Setup · [Controls](controls.md) · [Aircraft](aircraft.md) · [Recovery](troubleshooting.md)
 
-This guide covers **stable 1.0.0**. To [try Beta 8](../README.md#try-110-beta-8) without eye tracking, use 1.0.0 through **Enable integration** in step 4. Close 1.0.0, leave the link enabled and switch to the beta. The eye tracking requirements below apply to Eyes mode.
+Choose **one** download. [1.0.0](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0) is the stable release for eye tracking. [1.1.0 Beta 9](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.9) is a standalone prerelease for Head aim and eye tracking. You can start with either version.
 
 ## Before the headset goes on
 
 - Use 64-bit Windows with DCS World and the [x64 .NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Run DCS at least once to create a Saved Games profile.
-- For flight, use a headset and OpenXR runtime supporting `XR_EXT_eye_gaze_interaction`. Enable eye tracking and its permissions in your headset software. Complete the headset’s own eye calibration first.
+- For **Head** in Beta 9, use a headset with OpenXR head tracking. Skip eye calibration.
+- For **Eyes**, use a headset and OpenXR runtime supporting `XR_EXT_eye_gaze_interaction`. Enable eye tracking and its permissions in your headset software. Complete the headset’s own eye calibration first.
 - You can assign controls with DCS closed. The optional VR ring and the two guided adjustment routines require a compatible Direct3D 11 presentation path.
 - Back up your DCS settings. Close the simulator, launcher and any other eye-pointer tools before linking. If setup says it will pause another eye pointer, leave that tool installed so you can restore it later.
 
-Review the [licence](../LICENSE.md). In the GitHub release, download the Windows ZIP and its `.sha256` file. To check the download, open PowerShell in the download folder and run the following command.
+Review the [licence](../LICENSE.md). In the GitHub release, download the Windows ZIP and its `.sha256` file. To check the download, open PowerShell in the download folder and run the command matching your ZIP.
 
 ```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\SightlineXR-1.1.0-beta.9-win-x64.zip
 Get-FileHash -Algorithm SHA256 -LiteralPath .\SightlineXR-1.0.0-win-x64.zip
 ```
 
 Compare the entire hash with the release value. If they differ, stop and download again from the official release. Extract all files together. Leave the DLLs, manifests and Lua file beside **Sightline.exe**. Launch the executable with your usual Windows account.
 
-## Follow the five steps
+## First flight with Beta 9
+
+1. Check your DCS World and Saved Games folders. If you already have a working link, leave it enabled.
+2. Choose **Eyes** or **Head**. For a new connection, select **Enable integration** and confirm. If you skipped linking, open **Integration** to do it later.
+3. Check **Controls**. New users start with 12 actions unassigned. Set **Sightline Pointer**, **Left click**, **Right click** and **Recenter**. Match Recenter to DCS. You can bind **Toggle aim source** to switch in flight when both sources are available.
+4. Continue to the [first check in VR](getting-started.md#first-check-in-vr). Change aiming modes or adjust the pointer under **Tuning → Aim source**.
+
+**Changing versions** — Close the running app first. Keep the shared DCS link enabled. Beta 9 saves its own settings and reuses existing integration. Restoring or moving the link affects all versions.
+
+## First flight with stable 1.0.0
 
 ![Sightline XR setup wizard with five steps from Welcome to Controls](../assets/welcome.png)
 
@@ -46,7 +57,7 @@ The app reads selected cockpit and input metadata locally. It leaves the DCS ins
 
 Keep Sightline running. Launch DCS in OpenXR VR, enable **Use Mouse** in DCS VR options and try a parked aircraft in single-player. Use a mapped seat such as the AH-64D pilot. Unpause the simulation and give the DCS window focus.
 
-1. Recenter in DCS. Look at a large, harmless cockpit control and tap **Sightline Pointer** once.
+1. Recenter in DCS. Aim at a large, harmless cockpit control and tap **Sightline Pointer** once.
 2. Watch the actual DCS cursor and hover response. The optional ring shows the intended point. If the two disagree, [check alignment](controls.md) before clicking.
 3. Try a single click. Tap **Sightline Pointer** again to switch it off. The auto-off timer can also switch it off after 15 seconds without a snap.
 

@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Remove local data](docs/troubleshooting.md) · [Support](SUPPORT.md)
 
-This notice describes **Sightline XR DCS Edition 1.0.0 and 1.1.0 Beta 8** on Windows. The application uses local processing for eye or head aiming, controller input, cockpit maps and diagnostics. It has no Sightline account requirement, network telemetry upload, built-in analytics or live payment flow.
+This notice describes **Sightline XR DCS Edition 1.0.0, 1.1.0 Beta 8 and 1.1.0 Beta 9** on Windows. The application uses local processing for eye or head aiming, controller input, cockpit maps and diagnostics. It has no Sightline account requirement, network telemetry upload, built-in analytics or live payment flow.
 
 ## During use
 
@@ -13,12 +13,12 @@ This notice describes **Sightline XR DCS Edition 1.0.0 and 1.1.0 Beta 8** on Win
 
 ## Data on disk
 
-Open **Integration → Open data folder** to inspect `%LOCALAPPDATA%\SightlineXR`.
+Open **Integration → Open data folder** to inspect your settings. Stable uses `%LOCALAPPDATA%\SightlineXR`. Beta 9 opens its own folder under `Previews`. The shared link stays in the main SightlineXR folder.
 
 | File or folder | Purpose and retention |
 | --- | --- |
 | `options.json` | DCS paths, assigned keys, controller names and IDs, calibration and tuning settings. Retained across launches and restoration. |
-| `Previews\1.1.0-beta.8` | Separate beta settings and logs. On first use Beta 8 can import settings from an earlier preview or 1.0.0. The DCS link remains shared. |
+| `Previews\1.1.0-beta.8` and `Previews\1.1.0-beta.9` | Separate beta settings and logs. Each beta can import settings from an earlier preview or 1.0.0. The DCS link remains shared. |
 | `integration.json` | Integration receipt with local paths, hook hash and paused layer registrations. Required for restoration. Removed on successful restore. |
 | `Link` | Local OpenXR manifest, native bridge and possible backup copies. Inactive files can remain after restoration. |
 | `Maps` | Copies of custom cockpit maps you choose to import. Check the folder when removing personal data. |

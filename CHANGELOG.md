@@ -2,6 +2,14 @@
 
 [Home](README.md) · [Upgrade instructions](docs/troubleshooting.md) · [Known coverage limits](docs/aircraft.md)
 
+## 1.1.0 Beta 9 · Pre-release
+
+[Download Beta 9 for Windows x64](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.9) · [First flight](docs/getting-started.md)
+
+- **Standalone installation** — Get started with Head aim or Eyes directly in Beta 9. You no longer need to install 1.0.0 first.
+- **DCS integration** — Enable integration, change profiles and restore the previous setup directly from Beta 9. Existing links are reused.
+- **Upgrading** — Keep bindings, aim settings and calibration from the latest available beta profile or 1.0.0. Beta 9 saves changes separately. Close one version before starting the other and leave the shared link enabled.
+
 ## 1.1.0 Beta 8 · Pre-release
 
 [Beta 8 release and Windows download](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.8) · Requires the DCS integration from [1.0.0](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0).
