@@ -4,15 +4,15 @@
 
 ## Map before flying
 
-Stable 1.0.0 has 11 actions. [Beta 9](../README.md#try-110-beta-9) includes **Toggle aim source**. On a fresh installation all actions start unassigned.
+The 11 editable actions start unassigned on a fresh installation. The read-only **Recenter** row shows your [DCS bindings](#vr-recenter).
 
-In Beta 9, go to **Tuning → Aim source** and choose **Eyes** (the default) or **Head**. Head aim uses OpenXR head tracking. Adjust the pointer to suit your seat. With **Progressive vertical offset** enabled, the vertical adjustment grows from zero at eye level to its maximum as you tilt your head down 35°. Turn it off for a fixed offset.
+Go to **Tuning → Aim source** and choose **Eyes** (the default) or **Head**. Head aim uses OpenXR head tracking. Adjust the pointer to suit your seat. With **Progressive vertical offset** enabled, the vertical adjustment grows from zero at eye level to its maximum as you tilt your head down 35°. Turn it off for a fixed offset.
 
-Open **Controls** with the headset off. Choose **Assign** and press a keyboard key, joystick button or hat direction. Press **Esc** to cancel. If a switch on a different panel keeps being recorded, change **All controllers** to the device you want. Keyboard input is still available. The input monitor shows recent presses. Changes save automatically. **×** clears only the Sightline assignment.
+Open **Controls** with the headset off. Choose **Assign** and press a key, joystick button or hat direction. For a shortcut, hold one or more modifiers before pressing the main key. For example, hold **Ctrl + Shift** and press **K**. Left and right modifiers are distinct. Press **Esc** to cancel. If a switch on a different panel keeps being recorded, change **All controllers** to the device you want. Keyboard input is still available. The input monitor shows recent presses. Changes save automatically. **×** clears only the Sightline assignment.
 
-![Stable 1.0.0 on first launch with all 11 actions ready to assign](../assets/controls.png)
+![Controls in 1.1.0 showing a VR recenter shortcut read from the DCS UI Layer](../assets/controls.png)
 
-Start with **Sightline Pointer**, **Left click** and **Right click**. For **Recenter**, use the same input you assigned in DCS.
+Start with **Sightline Pointer**, **Left click** and **Right click**.
 
 | Action | How to use it |
 | --- | --- |
@@ -20,10 +20,10 @@ Start with **Sightline Pointer**, **Left click** and **Right click**. For **Rece
 | Left click / Right click | Press once or hold. Opposite directions of the same hat can be used independently. |
 | Middle click | Simulate pressing the mouse wheel. |
 | Wheel up / Wheel down | Press for one step. Hold to repeat when repeat is enabled. |
-| Recenter | Match the DCS recenter input. DCS recenters the view and Sightline resets its geometry. |
+| Recenter | Press a supported DCS binding to recenter your view and realign the pointer. |
 | Calibrate | In Eyes mode, start the guided eye-response check with one button. |
 | Align pointer | Match the simulator cursor to seven ring positions using the physical mouse. |
-| Toggle aim source (Beta 9) | Press to switch between Eyes and Head. If the other tracking source is unavailable, your current mode stays active. |
+| Toggle aim source | Press to switch between Eyes and Head. If the other tracking source is unavailable, your current mode stays active. |
 | Free aim | Hold to bypass snapping temporarily. |
 | Menu mode | Hold to use menu projection for an in-flight panel. |
 
@@ -37,7 +37,16 @@ The scanner uses saved changes, matching device presets and readable defaults. I
 
 - **To keep a DCS command**, assign a different Sightline input.
 - **To change a DCS command**, first note the shortcuts you want to keep. In DCS **Options → Controls**, choose the listed profile, command and device. **Clear combo** can remove every shortcut in the cell. Add back any you still need, save in DCS and select **Refresh** in Sightline.
-- **For Recenter**, compare with **recenter VR Headset** in the DCS **UI Layer**. Use the same unmodified key or the same controller and button or hat direction. A green **Aligned** label confirms a matching assignment in the files. The device may still be disconnected.
+
+## VR recenter
+
+If your view is off-center, the pointer may miss cockpit controls. Assign **recenter VR Headset** in **DCS Options → Controls → UI Layer**, then save. Open **Controls** in Sightline and select **Refresh** to see the change immediately. You can use any supported binding across multiple devices.
+
+- **Green** means the binding can recenter DCS and realign Sightline together. For example, hold **LCtrl** and press **Backspace** if you assigned that shortcut in DCS.
+- **Amber** marks a binding that Sightline cannot follow. If every assignment is amber, add a supported one in DCS. [Check the recenter limits](../CHANGELOG.md).
+- For a held controller modifier, add a button under **Modifiers** in the DCS Modifiers window. For example, hold throttle Button 5 and press stick Button 11. The **Switches** section creates a toggle that Sightline cannot follow.
+
+Recenter takes priority over another Sightline action using the same shortcut. A saved binding can remain visible while its controller is disconnected.
 
 ## Tune one symptom at a time
 

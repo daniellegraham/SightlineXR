@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Remove local data](docs/troubleshooting.md) · [Support](SUPPORT.md)
 
-This notice describes **Sightline XR DCS Edition 1.0.0, 1.1.0 Beta 8 and 1.1.0 Beta 9** on Windows. The application uses local processing for eye or head aiming, controller input, cockpit maps and diagnostics. It has no Sightline account requirement, network telemetry upload, built-in analytics or live payment flow.
+This notice describes **Sightline XR DCS Edition 1.1.0 and earlier releases** on Windows. The application uses local processing for eye or head aiming, controller input, cockpit maps and diagnostics. It has no Sightline account requirement, network telemetry upload, built-in analytics or in-app payment processing.
 
 ## During use
 
@@ -13,12 +13,14 @@ This notice describes **Sightline XR DCS Edition 1.0.0, 1.1.0 Beta 8 and 1.1.0 B
 
 ## Data on disk
 
-Open **Integration → Open data folder** to inspect your settings. Stable uses `%LOCALAPPDATA%\SightlineXR`. Beta 9 opens its own folder under `Previews`. The shared link stays in the main SightlineXR folder.
+Open **Integration → Open data folder** to inspect your settings. Stable versions use `%LOCALAPPDATA%\SightlineXR`. Earlier test versions use subfolders under `Previews`. The shared link stays in the main SightlineXR folder.
 
 | File or folder | Purpose and retention |
 | --- | --- |
-| `options.json` | DCS paths, assigned keys, controller names and IDs, calibration and tuning settings. Retained across launches and restoration. |
-| `Previews\1.1.0-beta.8` and `Previews\1.1.0-beta.9` | Separate beta settings and logs. Each beta can import settings from an earlier preview or 1.0.0. The DCS link remains shared. |
+| `options-1.1.json` | DCS paths, assigned keys, controller names and IDs, calibration and tuning. Version 1.1.0 imports the most recently saved valid earlier profile once. The original files stay in place. |
+| `language.txt` | Your choice of interface language or the preference to follow Windows. |
+| `options.json` | Original 1.0.0 settings, if present. |
+| `Previews` | Earlier test versions keep separate settings and logs here. The DCS link is shared. |
 | `integration.json` | Integration receipt with local paths, hook hash and paused layer registrations. Required for restoration. Removed on successful restore. |
 | `Link` | Local OpenXR manifest, native bridge and possible backup copies. Inactive files can remain after restoration. |
 | `Maps` | Copies of custom cockpit maps you choose to import. Check the folder when removing personal data. |
@@ -31,6 +33,6 @@ Enabling integration also registers a per-user OpenXR layer and creates `Scripts
 
 GitHub processes visits, release downloads and issue reports under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Public issues and attachments can be copied by others. Remove usernames, full paths, IDs, serial numbers, calibration values and private flight details before posting. Submit only short, redacted descriptions. The maintainer may use those reports to reproduce problems, answer questions and improve the project.
 
-The in-app coffee button in this version is a visual example. It neither opens a checkout nor takes payment. Your simulator, headset software, runtime, Windows and other services have their own privacy practices.
+In 1.1.0, **Buy me a coffee** opens a local dialog. Choosing Ko-fi or 爱发电 (Afdian) opens the selected creator page in your browser. The provider handles the visit and any payment. Sightline XR collects no payment details. The coffee button in 1.0.0 and earlier 1.1 betas was a visual preview. Your simulator, headset software, runtime, Windows and other services have their own privacy practices.
 
 For privacy questions, use [Support](SUPPORT.md) without posting private information. For suspected unintended exposure, follow [Security](SECURITY.md).

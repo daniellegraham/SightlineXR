@@ -1,18 +1,57 @@
 # Sightline XR release history
 
-[Home](README.md) · [Upgrade instructions](docs/troubleshooting.md) · [Known coverage limits](docs/aircraft.md)
+[Home](README.md) · [Upgrade instructions](docs/troubleshooting.md#updating-to-110) · [Known coverage limits](docs/aircraft.md)
+
+## 1.1.0 Stable
+
+Changes since 1.0.0, including features introduced in the 1.1 betas.
+
+### Eyes and Head aim
+
+- **Head aim** — Aim by turning your head, even without eye tracking. Choose **Eyes** or **Head** during setup or in **Tuning**.
+- **Adjustable pointer position** — Choose a fixed offset or let the pointer move progressively lower as you look down. With the default settings, tilting your head down 35° aims 55° below eye level.
+- **Switch in flight** — Assign **Toggle aim source** to switch between Eyes and Head. If the other source is unavailable, Sightline keeps your current mode. Switching releases held clicks and stops scrolling.
+- **Steady free aim** — Reduce pointer jitter between cockpit controls in Eyes mode.
+
+### VR recenter and controls
+
+- **One press recenters your view in DCS and realigns the Sightline XR pointer.** Sightline reads supported bindings from **DCS Options → Controls → UI Layer → recenter VR Headset**, including **LCtrl + Backspace** ([#1](https://github.com/daniellegraham/SightlineXR/issues/1)). You can use multiple devices. The Sightline **Recenter** row is read-only.
+- **Held controller modifiers** — Hold a controller button, then press a key, another button or a hat direction. For example, hold **Button 5** on your throttle and press **Button 11** on your stick.
+- **Binding status** — Supported recenter bindings appear in green and unsupported ones in amber. **Overview** and **Controls** show a warning only when every assigned recenter binding is unsupported.
+- **Keyboard shortcuts** — All 11 editable actions accept shortcuts such as **Ctrl + Shift + K**, including **Calibrate**, **Toggle aim source**, **Free aim** and **Menu mode**. Sightline distinguishes left and right modifiers.
+
+**Known limitations for VR recenter**
+
+- Numpad Enter as a separate recenter binding.
+- Keyboard modifiers combined with controller buttons or hats.
+- Bindings that use the **Switches** section of the DCS **Modifiers** window. This limitation does not apply to physical toggle switches on your HOTAS.
+
+### Cockpit snapping
+
+- **AH-64D Apache** — Snap to an MPD button and glance at its on-screen label. The pointer stays on the button while you read.
+- **OH-58D Kiowa** — Snap targets follow the pilot’s collective and disappear when the grip is hidden. Equipment-specific targets match the aircraft’s CMWS or ALQ-144 installation.
+- **CH-47F Chinook** — The windshield wiper, cargo hook master, GEN 1, GEN 2, APU GEN and APU switches each have one snap target.
+
+### Language and support
+
+- **Seven interface languages** — Choose English, 简体中文, 繁體中文, Deutsch, Español, Français or Русский from the globe in the title bar. Sightline follows the Windows display language by default. You can switch during setup or while using the app without losing your place.
+- **Optional support** — **Buy me a coffee** offers Ko-fi and 爱发电 (Afdian). Your browser opens only when you choose a provider. All DCS features remain free.
+
+### Updating from 1.0.0 or a beta
+
+1. Close Sightline XR, DCS and its launcher.
+2. Extract the **entire ZIP** into a new folder and run **Sightline.exe**. Keep the old folder until you have checked the new version.
+3. Check **Controls → Recenter**. If you need to change the binding, do so in the DCS **UI Layer**.
+4. Keep your existing DCS link. If **Integration** shows the OH-58D upgrade notice, select **Restore previous setup**, then **Enable integration** in 1.1.0 to get live Kiowa equipment and collective tracking. Keep DCS and its launcher closed during this step.
+
+**Your settings carry over.** On first launch, 1.1.0 copies the most recently saved valid profile from 1.0.0, Betas 1–9 or the 1.1 cockpit and keyboard previews. Your aim settings, calibration, tuning and bindings carry over except for the old manual Recenter assignment. Earlier profiles stay intact. All versions share the DCS link.
 
 ## 1.1.0 Beta 9 · Pre-release
 
-[Download Beta 9 for Windows x64](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.9) · [First flight](docs/getting-started.md)
-
-- **Standalone installation** — Get started with Head aim or Eyes directly in Beta 9. You no longer need to install 1.0.0 first.
-- **DCS integration** — Enable integration, change profiles and restore the previous setup directly from Beta 9. Existing links are reused.
-- **Upgrading** — Keep bindings, aim settings and calibration from the latest available beta profile or 1.0.0. Beta 9 saves changes separately. Close one version before starting the other and leave the shared link enabled.
+- Added standalone installation, DCS linking and restoration without requiring 1.0.0.
+- Imported earlier settings into a separate profile while reusing the shared DCS link.
 
 ## 1.1.0 Beta 8 · Pre-release
-
-[Beta 8 release and Windows download](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.1.0-beta.8) · Requires the DCS integration from [1.0.0](https://github.com/daniellegraham/SightlineXR/releases/tag/v1.0.0).
 
 - **Head aim** — Aim at cockpit controls by turning your head, even without eye tracking. Adjust the pointer position to suit your seat. Bind **Toggle aim source** to switch between Eyes and Head in flight with one press.
 - **Progressive vertical offset** — Reach lower panels with less head movement. The pointer stays level when you look straight ahead and gradually moves lower as you tilt your head down. With the default settings, tilt your head down **35°** to aim **55° below eye level**.
